@@ -1,0 +1,13 @@
+﻿phrase_id,snr_level_db,snr_before_db,snr_after_db,delta_snr_db,clipping_after_filter,lag_samples,output_file
+sp01,0,-0.6698,-0.6613,0.0086,False,0,results\processed_audio\sp01_restaurant_0dB_filtered.wav
+sp01,5,4.3301,4.2235,-0.1066,False,0,results\processed_audio\sp01_restaurant_5dB_filtered.wav
+sp01,10,9.3301,8.7203,-0.6098,False,0,results\processed_audio\sp01_restaurant_10dB_filtered.wav
+sp01,15,14.3301,12.5001,-1.83,False,0,results\processed_audio\sp01_restaurant_15dB_filtered.wav
+sp02,0,-0.6668,-0.6226,0.0442,False,0,results\processed_audio\sp02_restaurant_0dB_filtered.wav
+sp02,5,4.3332,4.289,-0.0442,False,0,results\processed_audio\sp02_restaurant_5dB_filtered.wav
+sp02,10,9.3332,8.7609,-0.5723,False,0,results\processed_audio\sp02_restaurant_10dB_filtered.wav
+sp02,15,14.3331,12.6173,-1.7158,False,0,results\processed_audio\sp02_restaurant_15dB_filtered.wav
+sp03,0,-0.5498,-0.5183,0.0315,False,0,results\processed_audio\sp03_restaurant_0dB_filtered.wav
+sp03,5,4.4502,4.4381,-0.012,False,0,results\processed_audio\sp03_restaurant_5dB_filtered.wav
+sp03,10,9.4503,9.1143,-0.336,False,0,results\processed_audio\sp03_restaurant_10dB_filtered.wav
+sp03,15,14.4504,13.2133,-1.2371,False,0,results\processed_audio\sp03_restaurant_15dB_filtered.wav
