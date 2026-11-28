@@ -1,3 +1,5 @@
 # Laboratory-Work-No.-3
-# Very very cool code!
-hiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii
+Artur570 - Ахмадеев Артур мт-202
+blobik - Шатров Иван мт-202
+memseki - Вельгаук Артем мт-202
+Ермолин Илья мт-202 и Подгайко мт201 в github нету, но в работе участвовали
